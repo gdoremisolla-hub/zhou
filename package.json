@@ -1,0 +1,17 @@
+{
+  "name": "library-monitor",
+  "version": "1.0.0",
+  "description": "图书馆监测应用",
+  "main": "www/index.html",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "webApkShell": {
+    "build_script": "npm run build",
+    "dist_path": "./dist",
+    "AP_ID": "com.library.monitor",
+    "AP_NAME": "图书馆监测"
+  },
+  "author": "",
+  "license": "MIT"
+}

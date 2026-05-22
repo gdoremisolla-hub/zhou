@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    overflow: hidden;
+    height: 100vh;
+}
+
+.app-container {
+    width: 100%;
+    height: 100vh;
+    background-image: url('https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?w=600&h=1000&fit=crop');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.app-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(100, 149, 237, 0.65);
+    z-index: 1;
+}
+
+.header {
+    position: relative;
+    z-index: 2;
+    height: 60px;
+    background: linear-gradient(to right, #e91e63, #9c27b0);
+}
+
+.main-content {
+    position: relative;
+    z-index: 2;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    height: calc(100vh - 60px);
+}
+
+.data-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.data-card {
+    background: linear-gradient(145deg, #fff9c4, #ffe0b2);
+    border-radius: 24px;
+    padding: 35px 20px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card-value {
+    font-size: 56px;
+    color: #e91e63;
+    margin-bottom: 12px;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+.card-label {
+    font-size: 18px;
+    color: #34495e;
+    font-weight: 600;
+}
+
+.fan-control {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.fan-button {
+    width: 140px;
+    height: 140px;
+    background: linear-gradient(145deg, #ffffff, #f0f0f0);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    margin-bottom: 18px;
+}
+
+.fan-icon {
+    font-size: 72px;
+}
+
+.fan-label {
+    font-size: 24px;
+    color: #2c3e50;
+    font-weight: 700;
+}
